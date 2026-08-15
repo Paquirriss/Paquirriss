@@ -1,23 +1,31 @@
-<p align="center">
-  <img src="https://i.imgur.com/zPepxrV.gif" width="700" height="250"> 
-</p>
+#  Sobre mí
 
+Soy Data Engineer en el sector bancario, especializado en el desarrollo de procesos ETL, preparación y transformación de datos, automatización de flujos y modelado de información para facilitar su análisis y consumo.
 
-# 🐒 Sobre mí:
+> **"Eres mi git pull de amor 🖤"**
 
-Hola, soy Paco. Soy licenciado en Tecnologías de la Información y trabajo en el sector bancario como App Deve en área de Data Preparation. Me dedico a desarrollar procesos ETL, automatizar flujos de datos para su análisis y modelar información para optimizar su uso. Además, disfruto los videojuegos, el fútbol y la música, especialmente Arctic Monkeys. 
+---
 
-**"Eres mi git pull de amor 🖤"**
+# 💻 Tech Stack
 
-
-# 💻 Tech stack:
 <p align="center">
   <a href="https://go-skill-icons.vercel.app/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=python,mysql,sqlserver,spark,azure,snowflake,docker,pandas,numpy,seaborn,matplotlib,git,github,django,notion" />
+    <img src="https://go-skill-icons.vercel.app/api/icons?i=python,bash,mysql,postgres,sqlserver,sqlite,hive,spark,pandas,jupyter,azure,gcp,snowflake,docker,airflow,git,github,bitbucket,jira,notion" />
   </a>
 </p>
 
-# 📊 GitHub Stats:
+---
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Paquirriss&theme=dark&_icons=true&hide_border=false&count_private=true&rank_icon=github)](https://git.io/streak-stats)
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Paquirriss&theme=dark&exclude_days=Sun%2CSat)](https://git.io/streak-stats)
+# GitHub Stats
+
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Paquirriss&theme=github_dark&bg_color=0d1117&border_color=39d353&title_color=ffffff&text_color=ffffff&icon_color=39d353"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://streak-stats.demolab.com/?user=Paquirriss&theme=github-dark&hide_border=false&exclude_days=Sun%2CSat"
+    width="505"
+    alt="GitHub Streak"
+  />
+</p>
